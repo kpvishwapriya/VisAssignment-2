@@ -1,0 +1,157 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body{
+    color: #0f0e0e ;
+    background-image: url(bgmy.png);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    
+    font-weight: bolder;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+.bgimage
+{
+width: 20%;
+height: 50%;
+border-radius: 50%;
+
+}
+
+nav
+{ 
+    background-image:url(https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDd0dzFzY2l1amFpc2VsN3Q1bWprcjNhNnlyZWtkM2JneGRxaG10cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KwZoSJlvep6Vy/giphy.gif);
+    position: sticky;
+    top: 0%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    
+}  
+nav ul
+{
+    display: flex;
+    justify-self:space-between;
+    align-items: center;
+
+}
+nav ul li
+{
+    list-style-type: none;
+    margin: 20px;
+}
+button
+{
+    padding: 10px 20px;
+    color: whitesmoke;
+    text-transform: capitalize;
+    background-color: rgb(223, 228, 249);
+    border-radius: 50%;
+    border: 2px solid blue;
+}
+p::first-letter
+{
+    color: #B62662;
+    font-style: italic;
+    font-weight: bold;
+    margin-left: 20px;
+}
+.projects
+{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+form
+{
+    border: 5px solid rgb(229, 15, 15)
+
+    
+} 
+main
+{
+    margin-top: 30px;
+}
+label
+{
+    display: block;
+}
+.reg 
+{
+    display: flex;
+    justify-content: space-around;
+    align-items:start;
+
+}
+.reg1
+{
+    padding: 20px 30px;
+    border-radius: 65%;
+    background-color: #09ed5d;
+}
+h1
+{
+    color: #B62662;
+}
+footer 
+{  margin-top: 30px;
+    text-align: end;
+    background-color: #B62662;
+    color: whitesmoke;
+    margin-right: 0%;
+    padding: 30px 30px;
+}
+.about
+{
+    color: rgb(8, 8, 8);
+}
+.ani
+{
+    color: rgb(234, 13, 13);   font-size: 40px
+}
+.about h1 span::after
+{
+    content: " ";
+    animation: anime 5s infinite linear;
+}
+@keyframes anime 
+{
+
+    0%
+    {
+        content: Web Developer;
+        color:blueviolet;
+    }
+    20%
+    {
+        content: Web Designer;
+        color: #B62662;
+    }
+    40%
+    {
+        content: Full Stack Developer;
+        color: olive;
+    }
+    60%
+    {
+        content: front_End Developer;
+        color: #000;
+    }
+    80%
+    {
+        content: Back-End Developer;
+        color: slateblue;
+    }
+    100%
+    {
+        content: Web Developer;
+        color: chartreuse;
+    }
+}
